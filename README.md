@@ -1,28 +1,42 @@
-# Secure Lab
+# Secure Lab 🔐
 
-A PHP and MySQL web security learning environment designed to practise, build, test, and demonstrate secure web application development.
+A PHP and MySQL web security learning environment built to practise, implement, test, and demonstrate secure web application development.
 
-## Project Overview
+## 📌 Project Overview
 
-Secure Lab is a personal learning and portfolio project focused on practical web security using PHP, MySQL, PDO, HTML, CSS, and JavaScript.
+Secure Lab is a hands-on web security learning and portfolio project focused on understanding common web application vulnerabilities and implementing practical security measures.
 
-## Features
+The application demonstrates secure authentication, session management, database protection, input validation, security monitoring, and practical security testing using PHP and MySQL.
 
-- User registration and login
-- Password hashing and verification
-- Session security
-- CSRF protection
-- Input validation
-- SQL injection prevention using PDO prepared statements
-- XSS prevention through output escaping
-- Failed login monitoring
-- Temporary account lockout
-- Security event logging
-- Admin dashboard and account management
-- Security learning centre
-- Practical security testing modules
+## ✨ Features
 
-## Technologies Used
+### Authentication and Account Security
+- User registration and login.
+- Secure password hashing and verification.
+- Session management and session ID regeneration.
+- CSRF protection.
+- Input validation.
+- Temporary account lockout after failed login attempts.
+
+### Database and Application Security
+- SQL injection prevention using PDO prepared statements.
+- XSS prevention through output escaping.
+- Secure database interaction.
+- Security event logging.
+
+### Security Monitoring and Administration
+- Failed login monitoring.
+- Security activity dashboard.
+- User account management.
+- Administrative dashboard.
+- Security event history.
+
+### Practical Learning Environment
+- Security learning centre.
+- Practical security testing modules.
+- Demonstrations of common web security concepts.
+
+## 🛠️ Technologies Used
 
 - PHP
 - MySQL
@@ -32,35 +46,38 @@ Secure Lab is a personal learning and portfolio project focused on practical web
 - JavaScript
 - XAMPP
 
-## Local Installation
+## ⚙️ Local Installation
 
-1. Install XAMPP.
-2. Copy the project into `htdocs/security-lab`.
+1. Install [XAMPP](https://www.apachefriends.org/).
+2. Copy the project into your XAMPP `htdocs` directory:
+
+   `htdocs/security-lab`
+
 3. Start Apache and MySQL.
 4. Create a MySQL database named `secure_lab`.
-5. Import `database/security_lab.sql` through phpMyAdmin.
+5. Import `database/security_lab.sql` using phpMyAdmin.
 6. Configure your database connection in `config/database.php`.
-7. Visit `http://localhost/security-lab/`.
+7. Open the application in your browser:
 
-## Security Notice
+   `http://localhost/security-lab/`
 
-This project is a learning environment and portfolio prototype, not a production-ready security platform.
+## 🔒 Security Notice
 
-All security testing should take place in a controlled local environment.
+Secure Lab is a personal learning environment and portfolio prototype. It is not a production-ready security platform.
 
-The SQL injection module uses a conceptual unsafe-query example; unsafe SQL execution is disabled in the public version.
+- Security testing should only take place in controlled local environments.
+- The SQL injection module uses a conceptual unsafe-query example; unsafe SQL execution is disabled in the public version.
+- Production deployment would require additional security review, configuration, testing, and hardening.
 
-Before production deployment, additional security review, configuration, testing, and hardening are required.
+## 🎯 Project Objectives
 
-## Project Purpose
+- Develop practical PHP and MySQL development skills.
+- Understand common web application vulnerabilities.
+- Implement secure authentication and session handling.
+- Practise database security and input validation.
+- Build an understanding of security monitoring and event logging.
 
-To develop practical skills in secure PHP development, database security, authentication, vulnerability awareness, and security monitoring.
-
-## Author
-
-Personal web security learning and portfolio project.
-
-## Screenshots
+## 📸 Screenshots
 
 ### User Dashboard
 ![User Dashboard](assets/images/dashboard.png)
@@ -76,3 +93,15 @@ Personal web security learning and portfolio project.
 
 ### Security Testing Lab
 ![Security Testing Lab](assets/images/testing-lab.png)
+
+## 👨‍💻 Author
+
+**Oluwapheezo**
+
+- GitHub: [@oluwapheezo](https://github.com/oluwapheezo)
+- Portfolio: [Visit my portfolio](https://olaportforlio.netlify.app/)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/olamilekan-animashaun-13b44b152/)
+
+---
+
+*Building practical web applications while learning and applying secure development principles.*
